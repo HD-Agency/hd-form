@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'plugins/hd-form',
+        'pretty_version' => 'dev-master',
+        'version' => 'dev-master',
+        'reference' => 'cd6e42f65ed6588ab7927e4d0412760ac121a192',
+        'type' => 'library',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => true,
+    ),
+    'versions' => array(
+        'openspout/openspout' => array(
+            'pretty_version' => 'v4.28.5',
+            'version' => '4.28.5.0',
+            'reference' => 'ab05a09fe6fce57c90338f83280648a9786ce36b',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../openspout/openspout',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'plugins/hd-form' => array(
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => 'cd6e42f65ed6588ab7927e4d0412760ac121a192',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'yahnis-elsts/plugin-update-checker' => array(
+            'pretty_version' => 'v6.0',
+            'version' => '6.0.0.0',
+            'reference' => 'bb71d4eaf1e83b645d5ae368eb4f2f6986752b5d',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../yahnis-elsts/plugin-update-checker',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);
